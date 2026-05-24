@@ -1,0 +1,21 @@
+
+========================================
+  PIPELINE COMPLETION REPORT
+========================================
+  Timestamp  : 2026-05-25 00:21:28
+  Status     : SUCCESS
+  Rows Loaded: 0
+  Regions    : 
+
+  Validation Results:
+    [PASS] output_not_empty
+           20 rows in output
+    [PASS] no_nulls_in_key_columns
+           0 nulls found
+    [PASS] revenue_positive
+           0 non-positive revenue rows
+    [PASS] all_regions_present
+           Missing regions: None
+
+  Failed Rules: 0
+========================================

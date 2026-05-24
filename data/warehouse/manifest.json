@@ -1,0 +1,12 @@
+{
+  "load_timestamp": "2026-05-25T00:21:28.597552",
+  "source_file": "data/processed/sales_summary.csv",
+  "rows_loaded": 20,
+  "regions": [
+    "East",
+    "North",
+    "South",
+    "West"
+  ],
+  "status": "success"
+}
